@@ -1,4 +1,3 @@
-# DCD 200 Final Portfolio
 ## Introduction
 Hello! My name is Cody Tudor, and welcome to my DCD 200 project portfolio at Coastal Carolina University. In this class, we covered a little bit of everything in Digital Culture and Design. We touched on video, audio, code, and even embroidery, and each project helped me refine my skills and better understand the concepts we covered. For me, I think the most interesting thing was understanding how we interact with technology. Technology plays such a huge role in our daily lives, but we rarely think about how it actually fits into that role. This class helped me turn ideas into reality in ways I never would have understood before. I felt comfortable with video, but everything else was a whole new world, starting with Markdown itself.
 ## Learning Markdown
